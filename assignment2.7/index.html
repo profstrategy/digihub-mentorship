@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Results and Weekly Class Timetable</title>
+</head>
+
+<body>
+    <header>
+        <h1>Academic Records</h1>
+        <p>Student assessment results and the weekly class timetable.</p>
+    </header>
+
+    <main>
+        <section aria-labelledby="results-heading">
+            <h2 id="results-heading">Student Results</h2>
+
+            <table>
+                <caption>Student scores in HTML, CSS and JavaScript</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Student</th>
+                        <th scope="col">HTML</th>
+                        <th scope="col">CSS</th>
+                        <th scope="col">JavaScript</th>
+                        <th scope="col">Total</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">Ada</th>
+                        <td>82</td>
+                        <td>71</td>
+                        <td>69</td>
+                        <td>222</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Musa</th>
+                        <td>75</td>
+                        <td>81</td>
+                        <td>74</td>
+                        <td>230</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Grace</th>
+                        <td>91</td>
+                        <td colspan="2">88</td>
+                        <td>259</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <th scope="row">Class total</th>
+                        <td>248</td>
+                        <td>240</td>
+                        <td>223</td>
+                        <td>711</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section aria-labelledby="timetable-heading">
+            <h2 id="timetable-heading">Weekly Class Timetable</h2>
+
+            <table>
+                <caption>Weekly timetable for the SEO Class</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Time</th>
+                        <th scope="col">Monday</th>
+                        <th scope="col">Tuesday</th>
+                        <th scope="col">Wednesday</th>
+                        <th scope="col">Thursday</th>
+                        <th scope="col">Friday</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">8:30–9:30</th>
+                        <td>Serch Console</td>
+                        <td>Metadata</td>
+                        <td>Local SEO</td>
+                        <td>AEO</td>
+                        <td>Web Design</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">9:45–10:45</th>
+                        <td>Metadata</td>
+                        <td>Serch Console </td>
+                        <td>Local SEO</td>
+                        <td>Web Design </td>
+                        <td>AEO</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11:00–12:00</th>
+                        <td>JavaScript</td>
+                        <td>AEO</td>
+                        <td>Metadata</td>
+                        <td>Web Design</td>
+                        <td>Serch Console </td>
+                    </tr>
+
+                    <tr class="break">
+                        <th colspan="6">Lunch Break — 12:00–1:00</th>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">1:00–2:00</th>
+                        <td>JavaScript</td>
+                        <td>AEO</td>
+                        <td>Metadata</td>
+                        <td>Web Design</td>
+                        <td>Serch Console </td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="6">
+                            Classes run Monday to Friday, with four teaching periods each day.
+                        </td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>End of academic records and weekly timetable.</p>
+    </footer>
+</body>
+
+</html>
