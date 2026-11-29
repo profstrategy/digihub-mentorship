@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentorship Application Form</title>
+</head>
+
+<body>
+
+    <main>
+        <form action="/audit-application" method="post">
+
+            <fieldset>
+                <div>
+                    <label for="full-name">Full name:</label>
+                    <input type="text" id="full-name" name="full_name" minlength="2" maxlength="80" autocomplete="name"
+                        required>
+                </div>
+
+                <div>
+                    <label for="email">Email address:</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                 <div>
+                    <label for="phone">Phone number:</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+                </div>
+                <div>
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" maxlength="100" required>
+                </div>
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" maxlength="200" required></textarea>
+                </div>
+            </fieldset>
+            <p>
+                <button type="submit">Submit Application</button>
+            </p>
+        </form>
+    </main>
+</body>
+
+</html>
