@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apply for a free AI search visibility audit from Bretosolution.">
+    <meta name="author" content="Bretosolution">
+    <title>Apply for a Free Audit | Bretosolution</title>
+</head>
+<body>
+
+    <header>
+        <a href="../index.html">
+            <img src="../images/logo.png" alt="Bretosolution logo">
+        </a>
+
+        <h1>Apply for a Free AI Visibility Audit</h1>
+        <p>Tell us about your business so we can assess how easily customers can discover it online.</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../services.html">Services</a></li>
+                <li><a href="../blog.html">Blog</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section aria-labelledby="application-heading">
+            <h2 id="application-heading">Business Audit Application</h2>
+
+            <p>
+                Complete the form below to request a free assessment of your
+                business's visibility across search engines and AI-powered platforms.
+            </p>
+
+            <p>
+                <strong>Important:</strong> This is an application form demonstration
+                for the HTML project. It does not currently send or store submissions.
+            </p>
+
+            <form action="../contact.html" method="post">
+
+                <fieldset>
+                    <legend>Business information</legend>
+
+                    <p>
+                        <label for="business-name">Business name:</label><br>
+                        <input
+                            type="text"
+                            id="business-name"
+                            name="business_name"
+                            minlength="2"
+                            maxlength="100"
+                            autocomplete="organization"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="business-email">Business email:</label><br>
+                        <input
+                            type="email"
+                            id="business-email"
+                            name="business_email"
+                            autocomplete="email"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="business-phone">Business phone number:</label><br>
+                        <input
+                            type="tel"
+                            id="business-phone"
+                            name="business_phone"
+                            autocomplete="tel"
+                            pattern="[+]?[0-9 ()-]{7,20}"
+                            title="Enter a valid phone number using digits, spaces, brackets, hyphens, and an optional plus sign."
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="website-url">Business website URL:</label><br>
+                        <input
+                            type="url"
+                            id="website-url"
+                            name="website_url"
+                            placeholder="https://example.com"
+                        >
+                    </p>
+
+                    <p>
+                        <label for="business-location">Business location:</label><br>
+                        <input
+                            type="text"
+                            id="business-location"
+                            name="business_location"
+                            placeholder="e.g. Lagos, Nigeria"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="industry">Business industry:</label><br>
+                        <select id="industry" name="industry" required>
+                            <option value="">Select your industry</option>
+                            <option value="hospitality">Hospitality</option>
+                            <option value="restaurant">Restaurant and food services</option>
+                            <option value="healthcare">Healthcare</option>
+                            <option value="fashion">Fashion and retail</option>
+                            <option value="technology">Technology</option>
+                            <option value="real-estate">Real estate</option>
+                            <option value="professional-services">Professional services</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Online visibility goals</legend>
+
+                    <p>What would you like to improve most?</p>
+
+                    <input
+                        type="radio"
+                        id="ai-visibility"
+                        name="primary_goal"
+                        value="ai-visibility"
+                        required
+                    >
+                    <label for="ai-visibility">Visibility in AI-powered search platforms</label><br>
+
+                    <input
+                        type="radio"
+                        id="google-visibility"
+                        name="primary_goal"
+                        value="google-visibility"
+                    >
+                    <label for="google-visibility">Visibility on Google and other search engines</label><br>
+
+                    <input
+                        type="radio"
+                        id="website-conversions"
+                        name="primary_goal"
+                        value="website-conversions"
+                    >
+                    <label for="website-conversions">Website performance and customer conversions</label><br>
+
+                    <input
+                        type="radio"
+                        id="all-goals"
+                        name="primary_goal"
+                        value="all-goals"
+                    >
+                    <label for="all-goals">All of the above</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Current business challenges</legend>
+
+                    <p>Select every challenge that applies to your business.</p>
+
+                    <input
+                        type="checkbox"
+                        id="not-mentioned"
+                        name="challenges"
+                        value="not-mentioned-by-ai"
+                    >
+                    <label for="not-mentioned">My business is rarely mentioned by AI assistants</label><br>
+
+                    <input
+                        type="checkbox"
+                        id="poor-search-ranking"
+                        name="challenges"
+                        value="poor-search-ranking"
+                    >
+                    <label for="poor-search-ranking">My business has poor search engine visibility</label><br>
+
+                    <input
+                        type="checkbox"
+                        id="no-website"
+                        name="challenges"
+                        value="no-website"
+                    >
+                    <label for="no-website">My business does not have a website</label><br>
+
+                    <input
+                        type="checkbox"
+                        id="low-conversions"
+                        name="challenges"
+                        value="low-conversions"
+                    >
+                    <label for="low-conversions">My website attracts visitors but generates few enquiries</label><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional information</legend>
+
+                    <p>
+                        <label for="business-message">
+                            Tell us more about your business and what you want to achieve:
+                        </label><br>
+                        <textarea
+                            id="business-message"
+                            name="business_message"
+                            rows="7"
+                            cols="50"
+                            minlength="20"
+                            maxlength="1500"
+                            placeholder="Describe your business, audience, and current online visibility challenges."
+                            required
+                        ></textarea>
+                    </p>
+
+                    <p>
+                        <label for="preferred-date">Preferred date for a follow-up:</label><br>
+                        <input
+                            type="date"
+                            id="preferred-date"
+                            name="preferred_date"
+                        >
+                    </p>
+                </fieldset>
+
+                <p>
+                    <input
+                        type="checkbox"
+                        id="application-consent"
+                        name="application_consent"
+                        value="yes"
+                        required
+                    >
+                    <label for="application-consent">
+                        I confirm that the information provided is accurate and agree
+                        to be contacted about this audit request.
+                    </label>
+                </p>
+
+                <button type="submit">Submit Audit Application</button>
+
+            </form>
+        </section>
+
+        <section aria-labelledby="next-steps-heading">
+            <h2 id="next-steps-heading">What Happens Next?</h2>
+
+            <ol>
+                <li>We review the business information you provide.</li>
+                <li>We assess your discoverability across relevant search platforms.</li>
+                <li>We identify visibility and website improvement opportunities.</li>
+                <li>We share findings and practical recommendations.</li>
+            </ol>
+
+            <p>
+                Have questions before applying?
+                <a href="../contact.html">Contact Bretosolution</a>.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            Email:
+            <a href="mailto:hello@bretosolution.com">hello@bretosolution.com</a>
+        </p>
+
+        <p>
+            <a href="../index.html">Return to homepage</a>
+        </p>
+
+        <p>&copy; 2026 Bretosolution. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
